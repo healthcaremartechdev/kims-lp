@@ -186,7 +186,7 @@ $_SESSION['captcha_question'] = "$num1 $operator $num2";
                   </div>
                   <div class="col-lg-12 form-group">
                     <input type="text" name="phone" id="phone" class="form-control" placeholder="Enter 10 Digit Mobile Number"
-                      pattern="[0-9]{10}" title="Should be 10 digit number"
+                       title="Should be 10 digit number"
                       value="+91"
                       minlength="10" maxlength="13" required>
                   </div>
