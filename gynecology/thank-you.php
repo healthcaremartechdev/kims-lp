@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+    <?php session_start(); ?>
 
 <head>
     <meta charset="UTF-8">
@@ -34,6 +35,23 @@
 <body>
 <!-- Google Tag Manager (noscript) -->
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NPDG225B" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- <script>
+  dataLayer.push({
+    'event':'cardiology',
+    'enhanced_conversion_data': {
+      "phone_number": '<?php echo isset($_SESSION['phone']) ? $_SESSION['phone'] : ''; ?>'
+    }
+  })
+</script> -->
+<script>
+  dataLayer.push({
+    'event':'ec_form_submit',
+    'user_data': {
+      "phone_number": '<?php echo isset($_SESSION['phone']) ? $_SESSION['phone'] : ''; ?>' /* Phone Number must be collected in the E.164 format, which means it must be 11 to 15 digits including a plus sign (+) prefix and country code with no dashes, parentheses, or spaces. Example: ‘+11231234567’ */
+    }
+  })
+</script>
   <!-- End Google Tag Manager (noscript) -->
     <section class="section">
         <div class="container">

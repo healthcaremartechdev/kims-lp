@@ -54,6 +54,7 @@ $_SESSION['captcha_question'] = "$num1 $operator $num2";
   <!-- Cusome css -->
   <link rel="stylesheet" href="css/custom.css">
   <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/css/intlTelInput.css">
 	<script src="https://www.google.com/recaptcha/api.js" async defer></script>
 
   <!-- Google Tag Manager -->
@@ -180,11 +181,17 @@ $_SESSION['captcha_question'] = "$num1 $operator $num2";
                   <div class="col-lg-12 form-group">
                     <input type="text" name="name" class="form-control" placeholder="Enter your name" required>
                   </div>
-                  <div class="col-lg-12 form-group">
+                  <!-- <div class="col-lg-12 form-group">
                     <input type="text" name="phone" class="form-control" placeholder="Enter 10 Digit Mobile Number"
                       pattern="[0-9]{10}" title="Should be 10 digit number"
                       oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*)\./g, '$1');"
                       minlength="10" maxlength="10" required>
+                  </div> -->
+                  <div class="col-lg-12 form-group">
+                    <input type="text" name="phone" id="phone" class="form-control" placeholder="Enter 10 Digit Mobile Number"
+                       title="Should be 10 digit number"
+                      value="+91"
+                      minlength="10" maxlength="13" required>
                   </div>
                   <div class="col-lg-12 form-group">
                     <textarea name="message" rows="2" class="form-control" placeholder="Message"></textarea>
@@ -927,6 +934,14 @@ $_SESSION['captcha_question'] = "$num1 $operator $num2";
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
   <script src="js/script.js"></script>
+  
+  <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/js/intlTelInput.min.js"></script>
+<script>
+  const input = document.querySelector("#phone");
+  window.intlTelInput(input, {
+    loadUtils: () => import("https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/js/utils.js"),
+  });
+</script>
 	
 	<script>
 	    function validateCaptcha() {
