@@ -55,6 +55,11 @@ $_SESSION['captcha_question'] = "$num1 $operator $num2";
   <link rel="stylesheet" href="css/custom.css">
   <link rel="stylesheet" href="css/responsive.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/css/intlTelInput.css">
+  <style>
+    .iti {
+      width: 100% !important;
+    }
+  </style>
 	<script src="https://www.google.com/recaptcha/api.js" async defer></script>
 
   <!-- Google Tag Manager -->
