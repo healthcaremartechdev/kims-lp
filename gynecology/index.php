@@ -940,12 +940,21 @@ $_SESSION['captcha_question'] = "$num1 $operator $num2";
   <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
   <script src="js/script.js"></script>
   
-  <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/js/intlTelInput.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/js/intlTelInput.min.js"></script>
+
 <script>
-  const input = document.querySelector("#phone");
-  window.intlTelInput(input, {
-    loadUtils: () => import("https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/js/utils.js"),
-  });
+    const input = document.querySelector("#phone");
+
+    const iti = window.intlTelInput(input, {
+        initialCountry: "in",
+        separateDialCode: true,
+        loadUtils: () => import("https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/js/utils.js"),
+    });
+
+    // Update phone number before form submission
+    input.closest("form").addEventListener("submit", function () {
+        input.value = iti.getNumber();
+    });
 </script>
 	
 	<script>
