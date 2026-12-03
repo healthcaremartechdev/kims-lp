@@ -7,26 +7,26 @@ $operator = $operators[array_rand($operators)];
 
 // Generate numbers based on operator
 switch ($operator) {
-    case '+':
-        $num1 = rand(1, 20);
-        $num2 = rand(1, 20);
-        $answer = $num1 + $num2;
-        break;
-    case '-':
-        $num1 = rand(10, 30);
-        $num2 = rand(1, $num1); // Ensure non-negative result
-        $answer = $num1 - $num2;
-        break;
-    case '*':
-        $num1 = rand(1, 10);
-        $num2 = rand(1, 10);
-        $answer = $num1 * $num2;
-        break;
-    case '/':
-        $num2 = rand(1, 10);
-        $answer = rand(1, 10);
-        $num1 = $num2 * $answer; // Ensure clean division
-        break;
+  case '+':
+    $num1 = rand(1, 20);
+    $num2 = rand(1, 20);
+    $answer = $num1 + $num2;
+    break;
+  case '-':
+    $num1 = rand(10, 30);
+    $num2 = rand(1, $num1); // Ensure non-negative result
+    $answer = $num1 - $num2;
+    break;
+  case '*':
+    $num1 = rand(1, 10);
+    $num2 = rand(1, 10);
+    $answer = $num1 * $num2;
+    break;
+  case '/':
+    $num2 = rand(1, 10);
+    $answer = rand(1, 10);
+    $num1 = $num2 * $answer; // Ensure clean division
+    break;
 }
 
 // Store the answer in session
@@ -55,7 +55,12 @@ $_SESSION['captcha_question'] = "$num1 $operator $num2";
   <link rel="stylesheet" href="css/custom.css">
   <link rel="stylesheet" href="css/responsive.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/css/intlTelInput.css">
-	<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+  <style>
+    .iti {
+      width: 100% !important;
+    }
+  </style>
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
 
   <!-- Google Tag Manager -->
   <script>
@@ -175,7 +180,7 @@ $_SESSION['captcha_question'] = "$num1 $operator $num2";
                 <div class="second"></div>
               </div>
               <h3 class="fw-bold text-danger fs-6 text-uppercase mb-3">Book an Appointment Request</h3>
-              <form action="mailer.php" method="post" >
+              <form action="mailer.php" method="post">
                 <input type="hidden" name="speciality" value="Orthopaedics">
                 <div class="row">
                   <div class="col-lg-12 form-group">
@@ -189,7 +194,7 @@ $_SESSION['captcha_question'] = "$num1 $operator $num2";
                   </div> -->
                   <div class="col-lg-12 form-group">
                     <input type="text" name="phone" id="phone" class="form-control" placeholder="Enter 10 Digit Mobile Number"
-                       title="Should be 10 digit number"
+                      title="Should be 10 digit number"
                       value="+91"
                       minlength="10" maxlength="13" required>
                   </div>
@@ -197,10 +202,10 @@ $_SESSION['captcha_question'] = "$num1 $operator $num2";
                     <textarea name="message" rows="2" class="form-control" placeholder="Message"></textarea>
                   </div>
                   <div class="col-lg-12 input-group mb-3">
-											
-						<label>Solve: <strong><?php echo $_SESSION['captcha_question']; ?> =</strong> </label>
-    					<input type="text" name="captcha" class="form-control" required>
-					</div>
+
+                    <label>Solve: <strong><?php echo $_SESSION['captcha_question']; ?> =</strong> </label>
+                    <input type="text" name="captcha" class="form-control" required>
+                  </div>
                   <div class="col-lg-12 form-group">
                     <input type="submit" value="Submit" class="btn submit-btn">
                   </div>
@@ -700,7 +705,7 @@ $_SESSION['captcha_question'] = "$num1 $operator $num2";
               <a href="#bannerSection" class="btn btn-primary"> Request An Appointment </a>
             </div>
           </div>
-          
+
           <!-- <div class="expart-card">
             <div class="expert-image position-relative">
               <img src="image/dr-madan-mohan.png" alt="" class="img-fluid">
@@ -1029,28 +1034,37 @@ $_SESSION['captcha_question'] = "$num1 $operator $num2";
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
   <script src="js/script.js"></script>
-  
-  <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/js/intlTelInput.min.js"></script>
-<script>
-  const input = document.querySelector("#phone");
-  window.intlTelInput(input, {
-    loadUtils: () => import("https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/js/utils.js"),
-  });
-</script>
-	
-	<script>
-	    function validateCaptcha() {
-        var response = grecaptcha.getResponse(); // Get the user's response from reCAPTCHA
 
-        if (response.length === 0) {
-            // No response from reCAPTCHA
-            alert("Please complete the reCAPTCHA.");
-            return false;
-        } else {
-            return true;
-        }
+  <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/js/intlTelInput.min.js"></script>
+
+  <script>
+    const input = document.querySelector("#phone");
+
+    const iti = window.intlTelInput(input, {
+      initialCountry: "in",
+      separateDialCode: true,
+      loadUtils: () => import("https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/js/utils.js"),
+    });
+
+    // Update phone number before form submission
+    input.closest("form").addEventListener("submit", function() {
+      input.value = iti.getNumber();
+    });
+  </script>
+
+  <script>
+    function validateCaptcha() {
+      var response = grecaptcha.getResponse(); // Get the user's response from reCAPTCHA
+
+      if (response.length === 0) {
+        // No response from reCAPTCHA
+        alert("Please complete the reCAPTCHA.");
+        return false;
+      } else {
+        return true;
+      }
     }
-	</script>
+  </script>
 
 </body>
 

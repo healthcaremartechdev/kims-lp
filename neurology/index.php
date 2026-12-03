@@ -56,6 +56,11 @@ $_SESSION['captcha_question'] = "$num1 $operator $num2";
   <link rel="stylesheet" href="css/responsive.css">
 
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/css/intlTelInput.css">
+  <style>
+    .iti {
+      width: 100% !important;
+    }
+  </style>
 
 
   <script src="https://www.google.com/recaptcha/api.js" async defer></script>
@@ -920,13 +925,21 @@ $_SESSION['captcha_question'] = "$num1 $operator $num2";
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
   <script src="js/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/js/intlTelInput.min.js"></script>
 
-  <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/js/intlTelInput.min.js"></script>
 <script>
-  const input = document.querySelector("#phone");
-  window.intlTelInput(input, {
-    loadUtils: () => import("https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/js/utils.js"),
-  });
+    const input = document.querySelector("#phone");
+
+    const iti = window.intlTelInput(input, {
+        initialCountry: "in",
+        separateDialCode: true,
+        loadUtils: () => import("https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.12/dist/js/utils.js"),
+    });
+
+    // Update phone number before form submission
+    input.closest("form").addEventListener("submit", function () {
+        input.value = iti.getNumber();
+    });
 </script>
 
 
