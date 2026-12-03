@@ -28,7 +28,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         exit;
     }
 	
-
+    $_SESSION['phone'] = $phone; // Store the phone number in the session
 	
 	/*$recaptchaResponse = $_REQUEST[ 'g-recaptcha-response' ];
 
