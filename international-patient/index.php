@@ -1464,17 +1464,34 @@ $_SESSION['captcha_question'] = "$num1 $operator $num2";
             });
         }
     </script>
-    <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.3/dist/js/intlTelInput.min.js"></script>
-    <script>
-        const phoneInputs = document.querySelectorAll('.phone');
-        phoneInputs.forEach((input) => {
-            window.intlTelInput(input, {
-                loadUtils: () => import(
-                    "https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.3/dist/js/utils.js"
-                ),
-            });
+   <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.3/dist/js/intlTelInput.min.js"></script>
+
+<script>
+    const phoneInputs = document.querySelectorAll('.phone');
+    const itiInstances = [];
+
+    phoneInputs.forEach((input) => {
+
+        const iti = window.intlTelInput(input, {
+            initialCountry: "in",
+            separateDialCode: true,
+            loadUtils: () => import(
+                "https://cdn.jsdelivr.net/npm/intl-tel-input@29.5.3/dist/js/utils.js"
+            ),
         });
-    </script>
+
+        itiInstances.push({
+            input: input,
+            iti: iti
+        });
+
+        // Update number on form submission
+        input.closest('form').addEventListener('submit', function () {
+            input.value = iti.getNumber();
+        });
+
+    });
+</script>
 
 
 </body>
