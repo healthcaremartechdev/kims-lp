@@ -122,9 +122,8 @@
           <div class="col-lg-7">
             <div class="h-100"></div>
           </div>
-          <div class="col-lg-5">
+          <!-- <div class="col-lg-5">
             <div class="banner-form">
-              <!-- <h6></h6> -->
               <h3 class="fw-bold text-danger fs-6 text-uppercase mb-2">CALL US</h3>
               <div class="d-flex align-items-center justify-content-center gap-2 mb-2">
                 <div class="header_icon">
@@ -132,7 +131,7 @@
                 </div>
                 <span class="text-lg fw-bold text-color fs-6"><a href="tel:04714712800">04714712800</a></span>
               </div>
-              <!-- <div class="or_box mb-2">
+              <div class="or_box mb-2">
                 <div class="first"></div>
                 <span class="fw-bold text-danger">OR</span>
                 <div class="second"></div>
@@ -160,9 +159,9 @@
                     <input type="submit" value="Submit" class="btn submit-btn">
                   </div>
                 </div>
-              </form> -->
+              </form>
             </div>
-          </div>
+          </div> -->
         </div>
       </div>
     </section>
