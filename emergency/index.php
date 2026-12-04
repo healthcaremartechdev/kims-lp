@@ -116,6 +116,7 @@
   <main class="main">
 
     <section class="banner-section" id="bannerSection">
+      <a href="tel:04714712800">
       <img src="image/banner.jpg" alt="" class="img-fluid w-100 d-lg-block d-md-none d-none">
       <img src="image/mobile-banner.jpg" alt="" class="img-fluid w-100 d-lg-none d-md-block d-block">
       <div class="container formSection ">
@@ -165,6 +166,7 @@
           </div> -->
         </div>
       </div>
+      </a>
     </section>
 
     <section class="section about-section pt-60" id="about">
