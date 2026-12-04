@@ -662,31 +662,34 @@
         </div>
       </div>
     </section> -->
- <!-- ===== OUR LOCATION SECTION: paste just above the footer ===== -->
+    <!-- ===== OUR LOCATION SECTION: paste just above the footer ===== -->
     <section class="loc-section" id="location">
-      <h2 class="loc-title">Our Location</h2>
 
-      <div class="loc-card">
-        <img class="loc-img" src="image/KIMS_exterior_image_a1f0ade290.jpg" alt="KIMSHEALTH Hospital, Trivandrum">
+      <div class="container">
+        <h2 class="loc-title">Our Location</h2>
 
-        <div class="loc-info">
-          <h3>KIMSHEALTH Hospital, Trivandrum</h3>
-          <p class="loc-addr">Anayara P.O, Trivandrum, Kerala 695029</p>
+        <div class="loc-card">
+          <img class="loc-img" src="image/KIMS_exterior_image_a1f0ade290.jpg" alt="KIMSHEALTH Hospital, Trivandrum">
 
-          <a class="loc-btn" href="tel:04714712800">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
-              <path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" />
-            </svg>
-            <span>0471 4712800</span>
-          </a>
+          <div class="loc-info">
+            <h3>KIMSHEALTH Hospital, Trivandrum</h3>
+            <p class="loc-addr">Anayara P.O, Trivandrum, Kerala 695029</p>
 
-          <a class="loc-btn" target="_blank" rel="noopener"
-            href="https://www.google.com/maps/place/KIMSHEALTH+Hospital+Trivandrum/data=!4m2!3m1!1s0x0:0x1171d7b1d8b4145a?sa=X&ved=1t:2428&ictx=111">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
-              <path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" />
-            </svg>
-            <span>Get Directions</span>
-          </a>
+            <a class="loc-btn" href="tel:04714712800">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z" />
+              </svg>
+              <span>0471 4712800</span>
+            </a>
+
+            <a class="loc-btn" target="_blank" rel="noopener"
+              href="https://www.google.com/maps/place/KIMSHEALTH+Hospital+Trivandrum/data=!4m2!3m1!1s0x0:0x1171d7b1d8b4145a?sa=X&ved=1t:2428&ictx=111">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" />
+              </svg>
+              <span>Get Directions</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -904,7 +907,7 @@
       </div>
     </section>
 
-   
+
   </main>
 
 
