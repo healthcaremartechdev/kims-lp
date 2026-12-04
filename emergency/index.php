@@ -76,7 +76,7 @@
                 </div>
               </div>
               <div class="col-lg-4 col-md-4 text-end pe-lg-0">
-                <a href="#" class="btn header_btn"> Book an appointment </a>
+                <a href="tel:04714712800" class="btn header_btn"> Book an appointment </a>
               </div>
             </div>
           </div>
@@ -88,17 +88,17 @@
       <div class="container">
         <nav class="header-menu-container">
           <div class="navbar-brand ps-1">
-            <a href="#">
+            <a href="https://www.kimshealth.org/lp/emergency/">
               <img src="image/logo.png" alt="" class="img-fluid">
             </a>
           </div>
           <div class="mobile_primary" id="primary-nav">
             <ul class="menu-navigation" id="menu-main-navigation-1">
               <li><a href="#about" class="anchor-menu">About Us</a></li>
-              <li><a href="#speciality" class="anchor-menu">Our Specialities</a></li>
+              <!-- <li><a href="#speciality" class="anchor-menu">Our Specialities</a></li> -->
               <li><a href="#conditionTreatment" class="anchor-menu">Conditions & Treatments</a></li>
               <li><a href="#expert" class="anchor-menu">Our Experts</a></li>
-              <li><a href="#testimonial" class="anchor-menu">Testimonials</a></li>
+              <!-- <li><a href="#testimonial" class="anchor-menu">Testimonials</a></li> -->
               <li><a href="#faq" class="anchor-menu">FAQs</a></li>
             </ul>
           </div>
@@ -132,7 +132,7 @@
                 </div>
                 <span class="text-lg fw-bold text-color fs-6"><a href="tel:04714712800">04714712800</a></span>
               </div>
-              <div class="or_box mb-2">
+              <!-- <div class="or_box mb-2">
                 <div class="first"></div>
                 <span class="fw-bold text-danger">OR</span>
                 <div class="second"></div>
@@ -160,7 +160,7 @@
                     <input type="submit" value="Submit" class="btn submit-btn">
                   </div>
                 </div>
-              </form>
+              </form> -->
             </div>
           </div>
         </div>
@@ -569,7 +569,7 @@
               <h3>Dr. K Suresh Kumar</h3>
               <p>Emergency Physician</p>
               <h4>FRCP, MD, DM, FACC</h4>
-              <a href="#" class="btn btn-primary"> Request An Appointment </a>
+              <a href="tel:04714712800" class="btn btn-primary"> Request An Appointment </a>
             </div>
           </div>
           <div class="expart-card">
@@ -580,7 +580,7 @@
               <h3>Dr. Shameem K U</h3>
               <p>Consultant & Group Clinical and Academic Coordinator</p>
               <h4>MD (Emergency Medicine), DNB (Emergency Medicine), NBE</h4>
-              <a href="#" class="btn btn-primary"> Request An Appointment </a>
+              <a href="tel:04714712800" class="btn btn-primary"> Request An Appointment </a>
             </div>
           </div>
         </div>
@@ -588,7 +588,7 @@
     </section>
 
     <!-- testimonials -->
-    <section class="section testimonial-section testimonial-bg" id="testimonial">
+    <!-- <section class="section testimonial-section testimonial-bg" id="testimonial">
       <div class="container">
         <div class="sec-title">
           <h2>Testimonials</h2>
@@ -662,7 +662,7 @@
 
         </div>
       </div>
-    </section>
+    </section> -->
 
 
     <section class="section faq-section" id="faq">
