@@ -1,4 +1,4 @@
-<?php include __DIR__ . '/mobile-only.php'; ?>
+<?php //include __DIR__ . '/mobile-only.php'; ?>
 <!DOCTYPE html>
 <html lang="en">
 
