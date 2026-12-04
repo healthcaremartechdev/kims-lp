@@ -824,7 +824,8 @@ if (!$isMobile) {
           flex-direction: column;
           align-items: stretch;
           gap: 0;
-          background: transparent
+          background: transparent;
+          padding: 0px;
         }
 
         .loc-img {
