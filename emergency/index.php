@@ -703,7 +703,7 @@
 
       .loc-title {
         text-align: center;
-        font-size: 20px;
+        /* font-size: 20px; */
         font-weight: 700;
         margin: 0 0 28px
       }
