@@ -825,7 +825,8 @@
         display: flex;
         align-items: center;
         gap: 28px;
-        padding: 4px 0 4px 0
+        padding: 10px;
+        border-radius: 5px;
       }
 
       .loc-img {
