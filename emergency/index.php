@@ -709,19 +709,19 @@
       }
 
       .loc-card {
-        max-width: 1100px;
+        /* max-width: 1100px; */
         margin: 0 auto;
         background: #de3030;
         display: flex;
         align-items: center;
         gap: 28px;
-        padding: 10px;
+        padding: 35px;
         border-radius: 5px;
       }
 
       .loc-img {
-        width: 310px;
-        height: 150px;
+        width: 360px;
+        /* height: 150px; */
         object-fit: cover;
         border-radius: 12px;
         box-shadow: 0 6px 16px rgba(0, 0, 0, .3);
@@ -739,13 +739,13 @@
 
       .loc-info h3 {
         margin: 0;
-        font-size: 16px;
+        /* font-size: 16px; */
         font-weight: 600
       }
 
       .loc-addr {
         margin: 0 0 4px;
-        font-size: 12.5px;
+        /* font-size: 12.5px; */
         opacity: .95
       }
 
