@@ -76,7 +76,7 @@
                 </div>
               </div>
               <div class="col-lg-4 col-md-4 text-end pe-lg-0">
-                <a href="tel:04714712800" class="btn header_btn"> Book an appointment </a>
+                <a href="tel:04714712800" class="btn header_btn"> Call Now </a>
               </div>
             </div>
           </div>
@@ -568,7 +568,7 @@
               <h3>Dr. K Suresh Kumar</h3>
               <p>Emergency Physician</p>
               <h4>FRCP, MD, DM, FACC</h4>
-              <a href="tel:04714712800" class="btn btn-primary"> Request An Appointment </a>
+              <a href="tel:04714712800" class="btn btn-primary"> Call Now </a>
             </div>
           </div>
           <div class="expart-card">
@@ -579,7 +579,7 @@
               <h3>Dr. Shameem K U</h3>
               <p>Consultant & Group Clinical and Academic Coordinator</p>
               <h4>MD (Emergency Medicine), DNB (Emergency Medicine), NBE</h4>
-              <a href="tel:04714712800" class="btn btn-primary"> Request An Appointment </a>
+              <a href="tel:04714712800" class="btn btn-primary"> Call Now </a>
             </div>
           </div>
         </div>
@@ -778,7 +778,7 @@
     <div class="container pt-3 pb-lg-2 pb-5">
       <div class="row">
         <div class="col-12 text-center">
-          <p>Copyright © 2024. KIMSHOSPITAL. All Rights Reserved</p>
+          <p>Copyright © <?= date("Y") ?>. KIMSHOSPITAL. All Rights Reserved</p>
         </div>
       </div>
     </div>
