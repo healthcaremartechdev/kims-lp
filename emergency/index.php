@@ -662,117 +662,7 @@
         </div>
       </div>
     </section> -->
-
-
-    <section class="section faq-section" id="faq">
-      <div class="container">
-        <div class="sec-title">
-          <h2>Frequently Asked Questions</h2>
-        </div>
-        <div class="accordion" id="accordionExample">
-          <div class="accordion-item">
-            <h2 class="accordion-header">
-              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1"
-                aria-expanded="true" aria-controls="collapse1">
-                <span>What is emergency medicine?</span>
-              </button>
-            </h2>
-            <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
-              <div class="accordion-body">
-                <p>Emergency medicine is a medical specialty focused on the immediate assessment, stabilization, and
-                  treatment of patients with acute illnesses or injuries.</p>
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
-                <span>What types of conditions are treated in the emergency department?</span>
-              </button>
-            </h2>
-            <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-              <div class="accordion-body">
-                <p>The emergency department treats a wide range of conditions, including heart attacks, strokes, trauma,
-                  respiratory distress, allergic reactions, and many more.</p>
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
-                <span>When should I go to the emergency department?</span>
-              </button>
-            </h2>
-            <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-              <div class="accordion-body">
-                <p>You should go to the emergency department for medical emergencies such as chest pain, difficulty
-                  breathing, severe injuries, sudden weakness, or loss of consciousness.</p>
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
-                <span>What can I expect during my visit to the emergency department?</span>
-              </button>
-            </h2>
-            <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-              <div class="accordion-body">
-                <p>You can expect to undergo a medical evaluation, including assessment of vital signs, diagnostic tests
-                  such as blood work or imaging, and timely treatment based on your condition.</p>
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
-                <span>How long will I have to wait in the emergency department?</span>
-              </button>
-            </h2>
-            <div id="collapse5" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-              <div class="accordion-body">
-                <p>Wait times vary depending on the severity of patients' conditions and the volume of patients.
-                  Patients with life-threatening emergencies are prioritized for immediate care.</p>
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                data-bs-target="#collapse6" aria-expanded="false" aria-controls="collapse6">
-                <span>Can I visit the emergency department for non-emergency issues?</span>
-              </button>
-            </h2>
-            <div id="collapse6" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-              <div class="accordion-body">
-                <p>The emergency department is designed to treat urgent and life-threatening conditions. Non-emergency
-                  issues are best addressed by primary care providers or urgent care centers.</p>
-              </div>
-            </div>
-          </div>
-          <div class="accordion-item">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                data-bs-target="#collapse7" aria-expanded="false" aria-controls="collapse7">
-                <span>What should I bring with me to the emergency department?</span>
-              </button>
-            </h2>
-            <div id="collapse7" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
-              <div class="accordion-body">
-                <p>Bring your identification, insurance information, list of medications, and any relevant medical
-                  history. If possible, bring a family member or friend for support and communication assistance.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== OUR LOCATION SECTION: paste just above the footer ===== -->
+ <!-- ===== OUR LOCATION SECTION: paste just above the footer ===== -->
     <section class="loc-section" id="location">
       <h2 class="loc-title">Our Location</h2>
 
@@ -905,6 +795,116 @@
         }
       }
     </style>
+
+    <section class="section faq-section" id="faq">
+      <div class="container">
+        <div class="sec-title">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="accordion" id="accordionExample">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1"
+                aria-expanded="true" aria-controls="collapse1">
+                <span>What is emergency medicine?</span>
+              </button>
+            </h2>
+            <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <p>Emergency medicine is a medical specialty focused on the immediate assessment, stabilization, and
+                  treatment of patients with acute illnesses or injuries.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                <span>What types of conditions are treated in the emergency department?</span>
+              </button>
+            </h2>
+            <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <p>The emergency department treats a wide range of conditions, including heart attacks, strokes, trauma,
+                  respiratory distress, allergic reactions, and many more.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                <span>When should I go to the emergency department?</span>
+              </button>
+            </h2>
+            <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <p>You should go to the emergency department for medical emergencies such as chest pain, difficulty
+                  breathing, severe injuries, sudden weakness, or loss of consciousness.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                <span>What can I expect during my visit to the emergency department?</span>
+              </button>
+            </h2>
+            <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <p>You can expect to undergo a medical evaluation, including assessment of vital signs, diagnostic tests
+                  such as blood work or imaging, and timely treatment based on your condition.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+                <span>How long will I have to wait in the emergency department?</span>
+              </button>
+            </h2>
+            <div id="collapse5" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <p>Wait times vary depending on the severity of patients' conditions and the volume of patients.
+                  Patients with life-threatening emergencies are prioritized for immediate care.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapse6" aria-expanded="false" aria-controls="collapse6">
+                <span>Can I visit the emergency department for non-emergency issues?</span>
+              </button>
+            </h2>
+            <div id="collapse6" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <p>The emergency department is designed to treat urgent and life-threatening conditions. Non-emergency
+                  issues are best addressed by primary care providers or urgent care centers.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapse7" aria-expanded="false" aria-controls="collapse7">
+                <span>What should I bring with me to the emergency department?</span>
+              </button>
+            </h2>
+            <div id="collapse7" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <p>Bring your identification, insurance information, list of medications, and any relevant medical
+                  history. If possible, bring a family member or friend for support and communication assistance.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
   </main>
 
 
